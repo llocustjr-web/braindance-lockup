@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Braindance 1.6.2 — Installer Manifest | Luke Kerry Locust, Jr.</title>
+<meta name="description" content="Locked-up manifest of the Braindance 1.6.2 Windows installer, kept by Luke Kerry Locust, Jr.">
+<style>
+  :root { --ink:#e8e4da; --paper:#14161c; --panel:#1d2029; --accent:#c9973f; --muted:#9a937f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, 'Times New Roman', serif; background:var(--paper); color:var(--ink); }
+  header { text-align:center; padding:56px 20px 10px; }
+  header .mark { font-size:64px; color:var(--accent); line-height:1; }
+  header h1 { font-size:38px; margin:12px 0 4px; letter-spacing:1px; }
+  header .sub { color:var(--muted); font-style:italic; font-size:18px; }
+  main { max-width:780px; margin:0 auto; padding:26px 22px 40px; font-size:17px; line-height:1.65; }
+  .card { background:var(--panel); border:1px solid #333849; border-radius:8px; padding:20px 24px; margin:24px 0; }
+  .card h2 { margin-top:0; color:var(--accent); letter-spacing:1px; font-size:21px; }
+  table { width:100%; border-collapse:collapse; font-size:15.5px; }
+  td { padding:6px 8px; border-bottom:1px solid #2b2f3d; vertical-align:top; }
+  td.k { color:var(--muted); width:190px; letter-spacing:.5px; }
+  code { font-family: Consolas, Menlo, monospace; font-size:14px; }
+  ul { margin:8px 0 8px 18px; padding:0; }
+  li { margin:5px 0; }
+  .github { text-align:center; padding:30px 20px; }
+  .github a { display:inline-block; font-size:20px; letter-spacing:1px; color:#14161c;
+              background:var(--accent); text-decoration:none; padding:13px 30px; border-radius:6px; }
+  .github a:hover { background:#e0b45c; }
+  .github .small { margin-top:12px; font-size:14.5px; }
+  .github .small a { display:inline; background:none; color:var(--accent); padding:0; font-size:14.5px; letter-spacing:0; }
+  footer { text-align:center; padding:20px 16px 34px; color:var(--muted); font-size:13.5px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="mark">&#128274;</div>
+  <h1>Braindance 1.6.2</h1>
+  <div class="sub">Windows installer manifest — locked up for the record</div>
+</header>
+
+<main>
+  <div class="card">
+    <h2>The File</h2>
+    <table>
+      <tr><td class="k">Product</td><td>Braindance</td></tr>
+      <tr><td class="k">Version</td><td>1.6.2</td></tr>
+      <tr><td class="k">Manufacturer</td><td>braindance</td></tr>
+      <tr><td class="k">ProductCode</td><td><code>{60E2AE12-3237-45B8-9181-85481C772287}</code></td></tr>
+      <tr><td class="k">UpgradeCode</td><td><code>{974E1B31-B549-5415-86DB-E5340D6F2D5C}</code></td></tr>
+      <tr><td class="k">App ID</td><td><code>ai.braindance.app</code></td></tr>
+      <tr><td class="k">Built with</td><td>WiX Toolset (WixUI_InstallDir)</td></tr>
+      <tr><td class="k">Signed by</td><td>Braindance Ltd, London, England — SSL.com EV Code Signing (timestamped 2026-01-29)</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>What's Inside</h2>
+    <ul>
+      <li><code>Braindance.exe</code> — the application, with desktop and Start Menu shortcuts</li>
+      <li><code>openxr_loader.dll</code> 1.1.50.0 — OpenXR runtime (the VR build)</li>
+      <li><code>gracia_sdk.dll</code>, <code>vr.dll</code>, <code>decompressor.dll</code>, <code>crashpad_handler.exe</code></li>
+      <li><code>liblzma.dll</code> 5.6.2.0 · <code>zlib1.dll</code> 1.3.1.0</li>
+      <li>Plaid-L / Plaid-M fonts and ~90 UI images: wrist menu, gesture and controller guides, passthrough, player controls</li>
+      <li>Installs the Microsoft Edge WebView2 runtime if needed, adds its folder to the system PATH, and writes the source .msi filename to <code>log.txt</code> in the install folder</li>
+    </ul>
+  </div>
+
+  <div class="github">
+    <a href="https://github.com/llocustjr-web">Luke Kerry Locust, Jr. on GitHub</a>
+    <div class="small">Research: <a href="https://github.com/llocustjr-web/TeamLocustResearch">TeamLocustResearch</a></div>
+  </div>
+</main>
+
+<footer>Manifest extracted from the installer database and locked up on December 2, 2026.</footer>
+
+</body>
+</html>
